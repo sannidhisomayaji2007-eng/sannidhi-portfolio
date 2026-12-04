@@ -1,0 +1,928 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sannidhi Somayaji — Software Developer &amp; AI/ML Enthusiast</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1469e0dddfc8dcc9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-bg': '#0B1120',
+        'secondary-bg': '#111827',
+        'card-bg': '#1E293B',
+        'primary-accent': '#6366F1',
+        'secondary-accent': '#06B6D4',
+        'main-text': '#F8FAFC',
+        'secondary-text': '#94A3B8',
+        'surface': '#0B1120',
+        'on-surface': '#F8FAFC',
+        'surface-container-low': '#111827',
+        'surface-container': '#1E293B',
+        'surface-container-high': '#2A3040',
+        'on-surface-variant': '#94A3B8',
+        'primary': '#494BD6',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#2F2EBE',
+        'on-primary-container': '#E1E0FF',
+        'secondary': '#06B6D4',
+        'on-secondary': '#001F26',
+        'secondary-container': '#004E5C',
+        'on-secondary-container': '#ACEDFF',
+        'outline': '#414658',
+        'outline-variant': '#2A3040',
+        'success': '#10B981',
+        'on-success': '#002114',
+        'error': '#DE3730',
+        'on-error': '#070707',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '250ms',
+        'section-enter': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'section-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'section-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @keyframes blink-caret {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    .typing-cursor {
+      animation: blink-caret 0.9s step-end infinite;
+    }
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 500ms cubic-bezier(0.2, 0, 0, 1), transform 500ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .reveal-section.is-hidden {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-section, .reveal-section.is-hidden {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .typing-cursor {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-primary-bg text-main-text font-body antialiased selection:bg-primary-accent/30 selection:text-main-text">
+  <div class="min-h-screen flex flex-col relative overflow-x-hidden">
+
+    <!-- Subtle Ambient Gradient Backdrop -->
+    <div class="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
+      <div class="absolute -top-40 -left-40 w-[520px] h-[520px] rounded-full bg-primary-accent/10 blur-3xl"></div>
+      <div class="absolute top-1/3 -right-40 w-[480px] h-[480px] rounded-full bg-secondary-accent/10 blur-3xl"></div>
+    </div>
+
+    <!-- Screen 1: Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 border-b border-outline-variant/80 bg-primary-bg/85 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="font-headline text-headline-sm tracking-tight text-main-text flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary-accent rounded-sm">
+          <span data-design-text-token="headline-sm">SANNIDHI</span><span class="text-secondary-accent" data-design-text-token="headline-sm">.</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" class="font-headline text-label-lg text-main-text hover:text-secondary-accent transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="#about" class="font-headline text-label-lg text-secondary-text hover:text-main-text transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+          <a href="#skills" class="font-headline text-label-lg text-secondary-text hover:text-main-text transition-colors duration-state-change" data-design-text-token="label-lg">Skills</a>
+          <a href="#projects" class="font-headline text-label-lg text-secondary-text hover:text-main-text transition-colors duration-state-change" data-design-text-token="label-lg">Projects</a>
+          <a href="#education" class="font-headline text-label-lg text-secondary-text hover:text-main-text transition-colors duration-state-change" data-design-text-token="label-lg">Education</a>
+          <a href="#certifications" class="font-headline text-label-lg text-secondary-text hover:text-main-text transition-colors duration-state-change" data-design-text-token="label-lg">Certifications</a>
+          <a href="#contact" class="font-headline text-label-lg text-secondary-text hover:text-main-text transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="handleResumeDownload()" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded bg-primary text-on-primary font-headline text-label-lg shadow-md shadow-primary/20 hover:bg-primary-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary-accent transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Resume</span>
+          </button>
+
+          <!-- Mobile Hamburger Button -->
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-card-bg/80 text-main-text hover:border-secondary-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary-accent transition-colors duration-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-outline-variant bg-secondary-bg/95 backdrop-blur-md">
+        <nav aria-label="Mobile Navigation" class="max-w-7xl mx-auto px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+          <a href="#home" class="mobile-nav-link px-3 py-2 rounded font-headline text-label-lg text-main-text hover:bg-card-bg" data-design-text-token="label-lg">Home</a>
+          <a href="#about" class="mobile-nav-link px-3 py-2 rounded font-headline text-label-lg text-secondary-text hover:bg-card-bg hover:text-main-text" data-design-text-token="label-lg">About</a>
+          <a href="#skills" class="mobile-nav-link px-3 py-2 rounded font-headline text-label-lg text-secondary-text hover:bg-card-bg hover:text-main-text" data-design-text-token="label-lg">Skills</a>
+          <a href="#projects" class="mobile-nav-link px-3 py-2 rounded font-headline text-label-lg text-secondary-text hover:bg-card-bg hover:text-main-text" data-design-text-token="label-lg">Projects</a>
+          <a href="#education" class="mobile-nav-link px-3 py-2 rounded font-headline text-label-lg text-secondary-text hover:bg-card-bg hover:text-main-text" data-design-text-token="label-lg">Education</a>
+          <a href="#certifications" class="mobile-nav-link px-3 py-2 rounded font-headline text-label-lg text-secondary-text hover:bg-card-bg hover:text-main-text" data-design-text-token="label-lg">Certifications</a>
+          <a href="#contact" class="mobile-nav-link px-3 py-2 rounded font-headline text-label-lg text-secondary-text hover:bg-card-bg hover:text-main-text" data-design-text-token="label-lg">Contact</a>
+          <button type="button" onclick="handleResumeDownload()" class="mt-gutter-xs inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-primary text-on-primary font-headline text-label-lg hover:bg-primary-accent">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Download Resume</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="relative z-10 flex-1">
+
+      <!-- Screen 2: Hero Section -->
+      <section id="home" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Column: Copy & CTAs -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: chip-with-icon -->
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-secondary-container/40 border border-secondary-accent/40 text-on-secondary-container font-label text-label-md">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                <span data-design-text-token="label-md">Udupi • REVA University, Bengaluru</span>
+              </span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-main-text text-balance" data-design-text-token="display-lg">
+                Hi, I&#39;m Sannidhi Somayaji.
+              </h1>
+              <p class="font-headline text-headline-sm md:text-headline-md text-secondary-accent" data-design-text-token="headline-md">
+                Aspiring Software Developer | AI/ML Enthusiast
+              </p>
+              <div class="flex items-center gap-gutter-sm pt-1">
+                <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">&gt;_</span>
+                <span id="typing-role" class="font-label text-body-md text-on-primary-container" data-design-text-token="body-md">Software Developer</span>
+                <span class="typing-cursor inline-block w-2 h-5 bg-secondary-accent" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <p class="font-body text-body-lg text-secondary-text max-w-prose text-pretty" data-design-text-token="body-lg">
+              I build intelligent applications and innovative software solutions that solve real-world problems.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-primary text-on-primary font-headline text-label-lg shadow-lg shadow-primary/25 hover:bg-primary-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary-accent transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Explore My Projects</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="handleResumeDownload()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded border border-outline bg-card-bg/60 backdrop-blur-md text-main-text font-headline text-label-lg hover:border-secondary-accent hover:text-secondary-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary-accent transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+                <span data-design-text-token="label-lg">Download Resume</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Professional Profile Image -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-sm">
+              <div class="absolute -inset-3 rounded-xl bg-gradient-to-tr from-primary-accent/30 via-secondary-accent/20 to-transparent blur-xl" aria-hidden="true"></div>
+              <div class="relative rounded-xl bg-card-bg/80 backdrop-blur-md border border-outline-variant p-3 shadow-2xl">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIt5NCqOjPFS2PHAp42baPkqIgRlBSYEAUkVPmt9o-17lsea5fyCXqGmft3Y1Z1kXQqCfn-BxambJj-5xuSA49_pxD8wgZ_Ao7q7kN34hRtRRDekUoFREgtFd3dcaYeLgANbIZrip0eEwchVoUP5DGQZEHZSMnGixz_vc83K3mqBe1NNz6eFu_d_uqTz7frf2kRi3kbbH0AI4JMGX7stB2Kst1M8VyXOykJdYeNuHBgI3GKl0BpCy_Jg" alt="Portrait of Sannidhi Somayaji, software developer and B.Tech student" class="w-full aspect-square object-cover rounded-lg" data-stitch-original-src="766847ac923539f3===../../images/profile_sannidhi.jpg">
+                <div class="mt-3 px-2 pb-1 flex items-center justify-between gap-gutter-sm">
+                  <div>
+                    <p class="font-headline text-title-lg text-main-text" data-design-text-token="title-lg">Sannidhi Somayaji</p>
+                    <p class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">B.Tech CS • AI / Full Stack</p>
+                  </div>
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success/15 border border-success/40 font-label text-label-md text-success" data-design-text-token="label-md">
+                    <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                    Open to Roles
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screen 3: About Me -->
+      <section id="about" class="bg-secondary-bg/70 border-y border-outline-variant/60 py-section-sm lg:py-section-lg reveal-section">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-label text-label-md text-secondary-accent uppercase tracking-wider" data-design-text-token="label-md">About Me</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-main-text text-balance" data-design-text-token="headline-lg">
+                Engineering Practical AI &amp; Full-Stack Software
+              </h2>
+              <p class="font-body text-body-md text-secondary-text text-pretty" data-design-text-token="body-md">
+                Originally from <strong class="text-main-text font-medium">Udupi, Karnataka</strong>, I am currently pursuing my Bachelor of Technology (B.Tech) at <strong class="text-main-text font-medium">REVA University, Bengaluru</strong>. My work sits at the intersection of modern web engineering and applied artificial intelligence.
+              </p>
+              <p class="font-body text-body-md text-secondary-text text-pretty" data-design-text-token="body-md">
+                I enjoy translating complex data and real-world bottlenecks into clean, responsive interfaces and reliable backend systems. My career goal is to contribute as a Software Development Engineer building scalable, AI-assisted products that deliver measurable impact.
+              </p>
+            </div>
+
+            <!-- 3 Highlight Cards -->
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-gutter-md items-stretch">
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg shadow-lg flex items-start gap-gutter-md hover:-translate-y-1 hover:border-primary-accent/60 transition-transform duration-card-hover ease-card-hover">
+                <div class="w-11 h-11 rounded bg-primary-container/60 text-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">psychology</span>
+                </div>
+                <div>
+                  <h3 class="font-headline text-title-lg text-main-text" data-design-text-token="title-lg">Problem Solver</h3>
+                  <p class="font-body text-body-sm text-secondary-text mt-1 text-pretty" data-design-text-token="body-sm">
+                    Approaching algorithmic and product challenges with structured decomposition and clean architecture.
+                  </p>
+                </div>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg shadow-lg flex items-start gap-gutter-md hover:-translate-y-1 hover:border-secondary-accent/60 transition-transform duration-card-hover ease-card-hover">
+                <div class="w-11 h-11 rounded bg-secondary-container/60 text-on-secondary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">trending_up</span>
+                </div>
+                <div>
+                  <h3 class="font-headline text-title-lg text-main-text" data-design-text-token="title-lg">Continuous Learner</h3>
+                  <p class="font-body text-body-sm text-secondary-text mt-1 text-pretty" data-design-text-token="body-sm">
+                    Actively exploring machine learning pipelines, modern frameworks, and system design fundamentals.
+                  </p>
+                </div>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg shadow-lg flex items-start gap-gutter-md hover:-translate-y-1 hover:border-primary-accent/60 transition-transform duration-card-hover ease-card-hover">
+                <div class="w-11 h-11 rounded bg-primary-container/60 text-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">memory</span>
+                </div>
+                <div>
+                  <h3 class="font-headline text-title-lg text-main-text" data-design-text-token="title-lg">Technology Enthusiast</h3>
+                  <p class="font-body text-body-sm text-secondary-text mt-1 text-pretty" data-design-text-token="body-sm">
+                    Passionate about intelligent automation, data-driven platforms, and developer productivity tools.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screen 4: Technical Skills -->
+      <section id="skills" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-lg reveal-section">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+          <span class="font-label text-label-md text-secondary-accent uppercase tracking-wider" data-design-text-token="label-md">Technical Stack</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-main-text" data-design-text-token="headline-lg">
+            Skills &amp; Core Competencies
+          </h2>
+          <p class="font-body text-body-md text-secondary-text max-w-prose" data-design-text-token="body-md">
+            A balanced foundation across systems programming, full-stack web development, databases, and applied AI.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Programming -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md h-full hover:-translate-y-1 hover:border-primary-accent/60 transition-transform duration-card-hover ease-card-hover">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[22px] text-primary-accent" aria-hidden="true">code</span>
+              <h3 class="font-headline text-headline-sm text-main-text" data-design-text-token="headline-sm">Programming</h3>
+            </header>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">C</span>
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">Python</span>
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">JavaScript</span>
+            </div>
+          </article>
+
+          <!-- Frontend -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md h-full hover:-translate-y-1 hover:border-secondary-accent/60 transition-transform duration-card-hover ease-card-hover">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[22px] text-secondary-accent" aria-hidden="true">web</span>
+              <h3 class="font-headline text-headline-sm text-main-text" data-design-text-token="headline-sm">Frontend</h3>
+            </header>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">HTML</span>
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">CSS</span>
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">React.js</span>
+            </div>
+          </article>
+
+          <!-- Backend -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md h-full hover:-translate-y-1 hover:border-primary-accent/60 transition-transform duration-card-hover ease-card-hover">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[22px] text-primary-accent" aria-hidden="true">dns</span>
+              <h3 class="font-headline text-headline-sm text-main-text" data-design-text-token="headline-sm">Backend</h3>
+            </header>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">Node.js</span>
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">Express.js</span>
+            </div>
+          </article>
+
+          <!-- Database -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md h-full hover:-translate-y-1 hover:border-secondary-accent/60 transition-transform duration-card-hover ease-card-hover">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[22px] text-secondary-accent" aria-hidden="true">database</span>
+              <h3 class="font-headline text-headline-sm text-main-text" data-design-text-token="headline-sm">Database</h3>
+            </header>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">MySQL</span>
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">MongoDB</span>
+            </div>
+          </article>
+
+          <!-- Tools -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md h-full hover:-translate-y-1 hover:border-primary-accent/60 transition-transform duration-card-hover ease-card-hover">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[22px] text-primary-accent" aria-hidden="true">build</span>
+              <h3 class="font-headline text-headline-sm text-main-text" data-design-text-token="headline-sm">Tools</h3>
+            </header>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">Git</span>
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">GitHub</span>
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md" data-design-text-token="label-md">VS Code</span>
+            </div>
+          </article>
+
+          <!-- Interests -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md h-full hover:-translate-y-1 hover:border-secondary-accent/60 transition-transform duration-card-hover ease-card-hover">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[22px] text-secondary-accent" aria-hidden="true">auto_awesome</span>
+              <h3 class="font-headline text-headline-sm text-main-text" data-design-text-token="headline-sm">Interests</h3>
+            </header>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="suggestion" class="inline-flex items-center px-3 py-1.5 rounded-full bg-primary-container/50 border border-primary-accent/40 text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Artificial Intelligence</span>
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="suggestion" class="inline-flex items-center px-3 py-1.5 rounded-full bg-primary-container/50 border border-primary-accent/40 text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Machine Learning</span>
+              <span data-component-id="chip-action" data-component-type="chip" data-component-variant="suggestion" class="inline-flex items-center px-3 py-1.5 rounded-full bg-primary-container/50 border border-primary-accent/40 text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Full Stack Development</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Screen 5: Featured Projects -->
+      <section id="projects" class="bg-secondary-bg/70 border-y border-outline-variant/60 py-section-sm lg:py-section-lg reveal-section">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+            <span class="font-label text-label-md text-secondary-accent uppercase tracking-wider" data-design-text-token="label-md">Selected Work</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-main-text" data-design-text-token="headline-lg">
+              Featured Projects
+            </h2>
+            <p class="font-body text-body-md text-secondary-text max-w-prose" data-design-text-token="body-md">
+              End-to-end AI and full-stack applications designed to turn complex data into actionable intelligence.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
+            <!-- Project 1: ExpenseAI -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant overflow-hidden shadow-xl flex flex-col h-full hover:-translate-y-1 hover:border-primary-accent/60 transition-transform duration-card-hover ease-card-hover">
+              <div class="relative overflow-hidden border-b border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCE4BdDJlkU9UKVTp-lV93iBxuKmzgcOHWsx_PPOW61TV1yNzi6vAP45dDKnlDQfY3yxv7zI3mrjBq3IWLVCVUrNAy-dKoLzfpeNkkO6_sRRbdDce3lkU2UVUltUK_jM_68zDW1pZHtCXNLGfYmU1LXYB0LcXZWq0hfI2HdE9B4PxJeCi95SR2U_E3Zap_FDsAgpVz6JP6e5fBjEF6PQZdM7qoYiuuMawQqhe13cZTGCfuGG1HLEo6ICB_whQ" alt="ExpenseAI personal finance analytics dashboard interface" class="w-full aspect-video object-cover" data-stitch-original-src="3b41e94a6b8e7677===../../images/project_expense_ai.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1">
+                <header>
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-headline-md text-main-text" data-design-text-token="headline-md">ExpenseAI</h3>
+                    <span class="font-label text-label-md text-secondary-accent" data-design-text-token="label-md">FinTech • AI</span>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-secondary-text text-pretty" data-design-text-token="body-md">
+                  AI-powered personal expense management application that tracks income, expenses, budgets, and savings while providing intelligent spending analysis and financial recommendations.
+                </p>
+
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm font-body text-body-sm text-main-text">
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-[16px] text-secondary-accent" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm">Expense tracking</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-[16px] text-secondary-accent" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm">Budget management</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-[16px] text-secondary-accent" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm">Spending analytics</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-[16px] text-secondary-accent" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm">AI-powered financial insights</span>
+                  </li>
+                </ul>
+
+                <div class="flex flex-wrap gap-gutter-xs pt-1">
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">React.js</span>
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Node.js</span>
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">MongoDB</span>
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Python ML</span>
+                </div>
+
+                <footer class="mt-auto pt-gutter-md border-t border-outline-variant flex flex-wrap items-center gap-gutter-sm">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded border border-outline bg-secondary-bg/60 text-main-text font-headline text-label-lg hover:border-primary-accent hover:text-primary-accent transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+                    <span data-design-text-token="label-lg">GitHub</span>
+                  </a>
+                  <a href="#contact" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-primary text-on-primary font-headline text-label-lg hover:bg-primary-accent transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+                    <span data-design-text-token="label-lg">Live Demo</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Project 2: RoadSafe AI -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant overflow-hidden shadow-xl flex flex-col h-full hover:-translate-y-1 hover:border-secondary-accent/60 transition-transform duration-card-hover ease-card-hover">
+              <div class="relative overflow-hidden border-b border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6368qfjtjBN4Dt0NStXhOfQSt6RfXnqjx63BfTrxJSPHzigFd04fAw9B1a-d-ebLZpDycivu0k9NI4iHRcpV60K-996nyAocGDthmZo4we0q5O_fsuaNgGqg5fdhsb7YxxH90tSOKb1_ypt7klnUSsgNEaBN35jTZAGKPVeIQ9-7etXcIKmDAh3vGUsmPf7xQcMyH1qkAquvzMm3FALdX9CmkL8v6RVFIyuQCHuN03fX8XnFdLzGZhiz7aMk" alt="RoadSafe AI geospatial accident risk heatmap visualization" class="w-full aspect-video object-cover" data-stitch-original-src="ba6778b60600378f===../../images/project_roadsafe_ai.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1">
+                <header>
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-headline-md text-main-text" data-design-text-token="headline-md">RoadSafe AI</h3>
+                    <span class="font-label text-label-md text-secondary-accent" data-design-text-token="label-md">GeoAI • Safety</span>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-secondary-text text-pretty" data-design-text-token="body-md">
+                  AI-powered road safety intelligence platform that identifies accident-prone locations and analyzes geographical accident patterns to improve road safety.
+                </p>
+
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm font-body text-body-sm text-main-text">
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-[16px] text-secondary-accent" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm">Accident risk analysis</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-[16px] text-secondary-accent" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm">Geographical visualization</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-[16px] text-secondary-accent" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm">Risk prediction</span>
+                  </li>
+                  <li class="flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-[16px] text-secondary-accent" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-sm">Road safety intelligence</span>
+                  </li>
+                </ul>
+
+                <div class="flex flex-wrap gap-gutter-xs pt-1">
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Python</span>
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Machine Learning</span>
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">React.js</span>
+                  <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Express.js</span>
+                </div>
+
+                <footer class="mt-auto pt-gutter-md border-t border-outline-variant flex flex-wrap items-center gap-gutter-sm">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded border border-outline bg-secondary-bg/60 text-main-text font-headline text-label-lg hover:border-primary-accent hover:text-primary-accent transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+                    <span data-design-text-token="label-lg">GitHub</span>
+                  </a>
+                  <a href="#contact" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-primary text-on-primary font-headline text-label-lg hover:bg-primary-accent transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+                    <span data-design-text-token="label-lg">Live Demo</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screen 6: Education Timeline -->
+      <section id="education" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-lg reveal-section">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+          <span class="font-label text-label-md text-secondary-accent uppercase tracking-wider" data-design-text-token="label-md">Academic Background</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-main-text" data-design-text-token="headline-lg">
+            Education
+          </h2>
+        </div>
+
+        <div class="relative pl-8 sm:pl-10 border-l-2 border-outline-variant flex flex-col gap-gutter-lg max-w-3xl">
+          <!-- Primary Timeline Node -->
+          <div class="relative">
+            <span class="absolute -left-[41px] sm:-left-[49px] top-6 w-4 h-4 rounded-full bg-secondary-accent ring-4 ring-primary-bg" aria-hidden="true"></span>
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg shadow-lg flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[22px] text-primary-accent" aria-hidden="true">school</span>
+                  <h3 class="font-headline text-headline-sm text-main-text" data-design-text-token="headline-sm">REVA University</h3>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-primary-container/60 border border-primary-accent/40 font-label text-label-md text-on-primary-container tabular-nums" data-design-text-token="label-md">
+                  Expected Graduation: 2027 (Editable)
+                </span>
+              </div>
+              <p class="font-headline text-title-lg text-secondary-accent" data-design-text-token="title-lg">
+                Bachelor of Technology (B.Tech)
+              </p>
+              <p class="font-body text-body-sm text-secondary-text flex items-center gap-gutter-xs" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                <span>Bengaluru, Karnataka</span>
+              </p>
+              <p class="font-body text-body-md text-secondary-text pt-1 text-pretty" data-design-text-token="body-md">
+                Coursework focused on Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management Systems, Artificial Intelligence, and Full-Stack Web Engineering.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screen 7: Certifications and Achievements -->
+      <section id="certifications" class="bg-secondary-bg/70 border-y border-outline-variant/60 py-section-sm lg:py-section-lg reveal-section">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+            <span class="font-label text-label-md text-secondary-accent uppercase tracking-wider" data-design-text-token="label-md">Milestones &amp; Recognition</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-main-text" data-design-text-token="headline-lg">
+              Certifications &amp; Achievements
+            </h2>
+            <p class="font-body text-body-md text-secondary-text max-w-prose" data-design-text-token="body-md">
+              Editable showcase of technical certifications, hackathons, workshops, and competitive coding milestones.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Technical Certifications -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm h-full hover:-translate-y-1 hover:border-primary-accent/60 transition-transform duration-card-hover ease-card-hover">
+              <div class="w-10 h-10 rounded bg-primary-container/60 text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span>
+              </div>
+              <span class="font-label text-label-md text-secondary-accent" data-design-text-token="label-md">Technical Certification</span>
+              <h3 class="font-headline text-title-lg text-main-text" data-design-text-token="title-lg">Machine Learning &amp; Python Specialization</h3>
+              <p class="font-body text-body-sm text-secondary-text text-pretty" data-design-text-token="body-sm">
+                Placeholder: Completed foundational certification in supervised learning, data preprocessing, and model evaluation.
+              </p>
+            </article>
+
+            <!-- Hackathons -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm h-full hover:-translate-y-1 hover:border-secondary-accent/60 transition-transform duration-card-hover ease-card-hover">
+              <div class="w-10 h-10 rounded bg-secondary-container/60 text-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">emoji_events</span>
+              </div>
+              <span class="font-label text-label-md text-secondary-accent" data-design-text-token="label-md">Hackathon</span>
+              <h3 class="font-headline text-title-lg text-main-text" data-design-text-token="title-lg">National AI &amp; Civic Tech Hackathon</h3>
+              <p class="font-body text-body-sm text-secondary-text text-pretty" data-design-text-token="body-sm">
+                Placeholder: Built and pitched a working AI prototype within 24 hours focused on urban road safety analytics.
+              </p>
+            </article>
+
+            <!-- Workshops -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm h-full hover:-translate-y-1 hover:border-primary-accent/60 transition-transform duration-card-hover ease-card-hover">
+              <div class="w-10 h-10 rounded bg-primary-container/60 text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">co_present</span>
+              </div>
+              <span class="font-label text-label-md text-secondary-accent" data-design-text-token="label-md">Workshop</span>
+              <h3 class="font-headline text-title-lg text-main-text" data-design-text-token="title-lg">Full-Stack MERN &amp; Cloud Bootcamp</h3>
+              <p class="font-body text-body-sm text-secondary-text text-pretty" data-design-text-token="body-sm">
+                Placeholder: Hands-on university workshop covering REST APIs, React state architecture, and MongoDB modeling.
+              </p>
+            </article>
+
+            <!-- Coding Achievements -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm h-full hover:-translate-y-1 hover:border-secondary-accent/60 transition-transform duration-card-hover ease-card-hover">
+              <div class="w-10 h-10 rounded bg-secondary-container/60 text-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">terminal</span>
+              </div>
+              <span class="font-label text-label-md text-secondary-accent" data-design-text-token="label-md">Coding Achievement</span>
+              <h3 class="font-headline text-title-lg text-main-text" data-design-text-token="title-lg">250+ Algorithmic Problems Solved</h3>
+              <p class="font-body text-body-sm text-secondary-text text-pretty" data-design-text-token="body-sm">
+                Placeholder: Consistent problem-solving across data structures, dynamic programming, and graph algorithms.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screen 8: Contact Section -->
+      <section id="contact" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-section-sm lg:py-section-lg reveal-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Left Info & Social Links -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-secondary-accent uppercase tracking-wider" data-design-text-token="label-md">Get In Touch</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-main-text text-balance" data-design-text-token="headline-lg">
+              Let&#39;s Build Something Intelligent
+            </h2>
+            <p class="font-body text-body-md text-secondary-text text-pretty" data-design-text-token="body-md">
+              Open to software engineering internships, AI/ML collaborations, and challenging full-stack projects.
+            </p>
+
+            <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+              <!-- Email -->
+              <a href="mailto:sannidhi.somayaji@example.com" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-md flex items-center gap-gutter-md hover:border-secondary-accent transition-colors duration-state-change">
+                <div class="w-10 h-10 rounded bg-secondary-container/60 text-on-secondary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mail</span>
+                </div>
+                <div>
+                  <p class="font-headline text-label-lg text-main-text" data-design-text-token="label-lg">Email</p>
+                  <p class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">sannidhi.somayaji@example.com</p>
+                </div>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-md flex items-center gap-gutter-md hover:border-primary-accent transition-colors duration-state-change">
+                <div class="w-10 h-10 rounded bg-primary-container/60 text-on-primary-container flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                </div>
+                <div>
+                  <p class="font-headline text-label-lg text-main-text" data-design-text-token="label-lg">LinkedIn</p>
+                  <p class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">linkedin.com/in/sannidhi-somayaji</p>
+                </div>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-md flex items-center gap-gutter-md hover:border-secondary-accent transition-colors duration-state-change">
+                <div class="w-10 h-10 rounded bg-surface-container-high text-main-text flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+                </div>
+                <div>
+                  <p class="font-headline text-label-lg text-main-text" data-design-text-token="label-lg">GitHub</p>
+                  <p class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">github.com/sannidhi-somayaji</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Contact Form -->
+          <div class="lg:col-span-7">
+            <form id="contact-form" onsubmit="handleContactSubmit(event)" class="rounded-lg bg-card-bg/80 backdrop-blur-md border border-outline-variant p-gutter-lg sm:p-gutter-xl shadow-xl flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+                  <span class="font-headline text-label-lg text-main-text" data-design-text-token="label-lg">Name</span>
+                  <input type="text" name="name" required placeholder="Your full name" class="w-full rounded bg-secondary-bg border border-outline text-main-text placeholder:text-secondary-text/60 px-gutter-md py-3 font-body text-body-md focus:outline-none focus:border-secondary-accent focus:ring-1 focus:ring-secondary-accent transition-colors duration-state-change">
+                </label>
+
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+                  <span class="font-headline text-label-lg text-main-text" data-design-text-token="label-lg">Email</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined text-[18px] text-secondary-text absolute left-3.5 pointer-events-none" aria-hidden="true">alternate_email</span>
+                    <input type="email" name="email" required inputmode="email" placeholder="you@domain.com" class="w-full rounded bg-secondary-bg border border-outline text-main-text placeholder:text-secondary-text/60 pl-10 pr-gutter-md py-3 font-body text-body-md focus:outline-none focus:border-secondary-accent focus:ring-1 focus:ring-secondary-accent transition-colors duration-state-change">
+                  </div>
+                </label>
+              </div>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+                <span class="font-headline text-label-lg text-main-text" data-design-text-token="label-lg">Subject</span>
+                <input type="text" name="subject" required placeholder="Project collaboration or internship inquiry" class="w-full rounded bg-secondary-bg border border-outline text-main-text placeholder:text-secondary-text/60 px-gutter-md py-3 font-body text-body-md focus:outline-none focus:border-secondary-accent focus:ring-1 focus:ring-secondary-accent transition-colors duration-state-change">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs w-full">
+                <span class="font-headline text-label-lg text-main-text" data-design-text-token="label-lg">Message</span>
+                <textarea name="message" rows="4" required placeholder="Tell me about your project or opportunity..." class="w-full rounded bg-secondary-bg border border-outline text-main-text placeholder:text-secondary-text/60 px-gutter-md py-3 font-body text-body-md focus:outline-none focus:border-secondary-accent focus:ring-1 focus:ring-secondary-accent transition-colors duration-state-change resize-y"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-1">
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-headline text-label-lg shadow-lg shadow-primary/25 hover:bg-primary-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary-accent transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+                  <span data-design-text-token="label-lg">Send Message</span>
+                </button>
+                <p id="form-feedback" class="hidden font-body text-body-sm text-success" role="status" data-design-text-token="body-sm">
+                  Message ready! Thanks for reaching out to Sannidhi.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Screen 9: Footer -->
+    <footer class="relative z-10 bg-secondary-bg border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-gutter-xl">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <a href="#home" class="font-headline text-headline-sm text-main-text" data-design-text-token="headline-sm">
+              Sannidhi Somayaji
+            </a>
+            <p class="font-body text-body-sm text-secondary-text" data-design-text-token="body-sm">
+              B.Tech Student • Software Developer • Udupi &amp; Bengaluru
+            </p>
+          </div>
+
+          <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-gutter-md">
+            <a href="#home" class="font-body text-body-sm text-secondary-text hover:text-main-text transition-colors" data-design-text-token="body-sm">Home</a>
+            <a href="#about" class="font-body text-body-sm text-secondary-text hover:text-main-text transition-colors" data-design-text-token="body-sm">About</a>
+            <a href="#skills" class="font-body text-body-sm text-secondary-text hover:text-main-text transition-colors" data-design-text-token="body-sm">Skills</a>
+            <a href="#projects" class="font-body text-body-sm text-secondary-text hover:text-main-text transition-colors" data-design-text-token="body-sm">Projects</a>
+            <a href="#education" class="font-body text-body-sm text-secondary-text hover:text-main-text transition-colors" data-design-text-token="body-sm">Education</a>
+            <a href="#contact" class="font-body text-body-sm text-secondary-text hover:text-main-text transition-colors" data-design-text-token="body-sm">Contact</a>
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-card-bg text-secondary-text hover:text-main-text hover:border-secondary-accent transition-colors">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-card-bg text-secondary-text hover:text-main-text hover:border-primary-accent transition-colors">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+            </a>
+            <a href="mailto:sannidhi.somayaji@example.com" aria-label="Email Sannidhi" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-card-bg text-secondary-text hover:text-main-text hover:border-secondary-accent transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mail</span>
+            </a>
+            <!-- Back-to-top button -->
+            <a href="#home" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to top" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-primary-accent/50 bg-primary-container/50 text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_upward</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-gutter-lg pt-gutter-md border-t border-outline-variant/60 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">
+            © 2026 Sannidhi Somayaji. All rights reserved.
+          </p>
+          <p class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">
+            Crafted with precision • Dark Mode
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Toast Notification for Resume Download -->
+    <div id="resume-toast" class="hidden fixed bottom-6 right-6 z-50 rounded-lg bg-card-bg border border-secondary-accent/60 px-gutter-md py-3 shadow-2xl flex items-center gap-gutter-sm" role="status">
+      <span class="material-symbols-outlined text-[20px] text-secondary-accent" aria-hidden="true">description</span>
+      <span class="font-body text-body-sm text-main-text" data-design-text-token="body-sm">Resume PDF preview ready — attach your CV link here.</span>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      // 1. Mobile Hamburger Menu Toggle
+      var toggleBtn = document.getElementById('mobile-menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      var menuIcon = document.getElementById('mobile-menu-icon');
+      var mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (toggleBtn && mobileMenu && menuIcon) {
+        toggleBtn.addEventListener('click', function () {
+          var isOpen = !mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden', isOpen);
+          toggleBtn.setAttribute('aria-expanded', String(!isOpen));
+          menuIcon.textContent = isOpen ? 'menu' : 'close';
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          });
+        });
+      }
+
+      // 2. Animated Typing Effect in Hero
+      var roles = [
+        'Software Developer',
+        'AI/ML Enthusiast',
+        'Problem Solver',
+        'Full Stack Developer'
+      ];
+      var typingEl = document.getElementById('typing-role');
+      var roleIndex = 0;
+      var charIndex = roles[0].length;
+      var isDeleting = false;
+      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function tickTyping() {
+        if (!typingEl || prefersReduced) return;
+        var currentRole = roles[roleIndex];
+        if (isDeleting) {
+          charIndex--;
+          typingEl.textContent = currentRole.substring(0, charIndex);
+          if (charIndex <= 0) {
+            isDeleting = false;
+            roleIndex = (roleIndex + 1) % roles.length;
+            setTimeout(tickTyping, 350);
+            return;
+          }
+          setTimeout(tickTyping, 45);
+        } else {
+          charIndex++;
+          typingEl.textContent = currentRole.substring(0, charIndex);
+          if (charIndex >= currentRole.length) {
+            isDeleting = true;
+            setTimeout(tickTyping, 1600);
+            return;
+          }
+          setTimeout(tickTyping, 80);
+        }
+      }
+
+      if (typingEl && !prefersReduced) {
+        setTimeout(function () {
+          isDeleting = true;
+          tickTyping();
+        }, 1600);
+      }
+
+      // 3. Scroll Reveal Animations
+      if ('IntersectionObserver' in window && !prefersReduced) {
+        var sections = document.querySelectorAll('.reveal-section');
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.remove('is-hidden');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+
+        sections.forEach(function (sec) {
+          var rect = sec.getBoundingClientRect();
+          if (rect.top > window.innerHeight) {
+            sec.classList.add('is-hidden');
+          }
+          observer.observe(sec);
+        });
+      }
+    })();
+
+    function handleResumeDownload() {
+      var toast = document.getElementById('resume-toast');
+      if (!toast) return;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__resumeToastTimer);
+      window.__resumeToastTimer = setTimeout(function () {
+        toast.classList.add('hidden');
+      }, 3200);
+    }
+
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      var feedback = document.getElementById('form-feedback');
+      var form = document.getElementById('contact-form');
+      if (feedback) {
+        feedback.classList.remove('hidden');
+      }
+      if (form) {
+        form.reset();
+      }
+    }
+  </script>
+
+
+</body></html>
